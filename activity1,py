@@ -1,0 +1,13 @@
+starting_number=int(input("Enter the starting number: "))
+ending_number=int(input("Enter the ending number: "))
+even=[]
+odd=[]
+for i in range(starting_number,ending_number+1):
+    square_numbers=i**2  
+    if square_numbers%2==0:
+        even.append(square_numbers)
+    else:
+        odd.append(square_numbers)
+print(f"\nSquares of numbers from {starting_number} to {ending_number}:")
+print("Even squares:", even)
+print("Odd squares:", odd)
